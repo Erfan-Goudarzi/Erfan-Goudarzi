@@ -38,21 +38,6 @@ I enjoy exploring data, building machine learning models, experimenting with alg
 - Linux
 - Computer Networks
 
-### 📌 Featured Projects
-
-**1. EmoTag – Emotion Clustering**
-- Exploring emotion-related data using K-Means.
-- Data preprocessing, feature selection, and clustering analysis.
-
-**2. Bank Marketing Classification**
-- Comparing classification algorithms.
-- Decision Tree, Random Forest, and AdaBoost.
-- Model evaluation using classification metrics.
-
-**3. Regression Models Comparison**
-- Comparing Linear Regression, Ridge, Lasso, and ElasticNet.
-- Evaluating models using MAE, MSE, and R².
-
 ---
 
 ### 🎓 Education
